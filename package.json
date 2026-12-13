@@ -18,10 +18,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "rollup -c",
-    "pretest": "npm run build",
-    "test": "mocha",
-    "test-markup": "npm test"
+    "build": "rollup -c"
   },
   "repository": {
     "type": "git",

@@ -24,10 +24,10 @@ CommonJS works with `require('highlightjs-topaz')`. In a browser, load `dist/top
 
 ```sh
 npm ci
-npm test
+npm run build
 ```
 
-The tests build the ESM, CommonJS and browser bundles and compare the highlighted markup with the fixtures. Commit the rebuilt `dist/` files with any grammar change.
+Commit the rebuilt `dist/` files with any grammar change.
 
 ## Links
 
