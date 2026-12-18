@@ -2,6 +2,8 @@
 
 Syntax highlighting for [Topaz](https://topaz.ooo/), a general-purpose programming language with typesetting built in. It uses the standard Highlight.js scopes, so every existing theme works.
 
+The highlighting rules follow the Topaz 5.21 syntax line. Syntax highlighting is not language validation or a claim of Topaz 6.0 compatibility.
+
 ## Install
 
 ```sh
@@ -31,7 +33,7 @@ Commit the rebuilt `dist/` files with any grammar change.
 
 ## Links
 
-- [Topaz documentation](https://topaz.ooo/en/docs)
+- [Topaz 5.21 documentation](https://topaz.ooo/v5.21/en/docs)
 - [Topaz source](https://github.com/studiohaze/topaz)
 - [Lexical rules](https://topaz.ooo/v5.21/en/docs/language/lexical-layout)
 - [Strings and templates](https://topaz.ooo/v5.21/en/docs/language/strings-templates)
